@@ -1,27 +1,27 @@
 [
   {
     "kategorie": "Highest Checkout",
-    "wert": 58,
-    "spieler": "Franz-Josef"
+    "wert": 95,
+    "spieler": "Martin"
   },
   {
     "kategorie": "Best Leg",
-    "wert": 19,
+    "wert": 21,
     "spieler": "Martin"
   },
   {
     "kategorie": "Highest 3-Dart Average",
-    "wert": 58.56,
+    "wert": 56.36,
     "spieler": "Martin"
   },
   {
     "kategorie": "Highest First 9 Average",
-    "wert": 67.83,
+    "wert": 73.67,
     "spieler": "Martin"
   },
   {
     "kategorie": "Most 140s",
-    "wert": 4,
+    "wert": 5,
     "spieler": "Martin"
   }
 ]
